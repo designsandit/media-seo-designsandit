@@ -4,13 +4,15 @@ Tags: media, rename, alt text, image seo, ai
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.5.1
+Stable tag: 1.5.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Renombra imágenes sin romper enlaces y genera con IA el texto alternativo, el título y la leyenda de cada imagen.
 
 == Description ==
+
+Guía completa, capturas y preguntas frecuentes: https://www.designsandit.com/plugin-crea-texto-alternativo-wordpress-media-seo/
 
 Media SEO resuelve dos tareas de la biblioteca de medios que casi siempre se hacen a mano: ponerle un nombre útil al archivo y llenar sus textos.
 
@@ -62,6 +64,9 @@ Abre la URL vieja de la imagen. Si da error 404, el servidor no está enviando a
 Porque la descripción solo aparece en la página de adjunto de la imagen, que WordPress desactiva desde la versión 6.4. Se puede activar en los ajustes.
 
 == Changelog ==
+
+= 1.5.2 =
+* Enlaces a la guía del plugin en designsandit.com desde los ajustes y la lista de plugins.
 
 = 1.5.1 =
 * Archivos sin uso también revisa los archivos del tema activo y de su tema padre (CSS, JS y plantillas), para no marcar como sin uso una imagen que el tema usa por URL.

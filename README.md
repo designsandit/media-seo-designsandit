@@ -2,6 +2,8 @@
 
 Plugin de WordPress para renombrar imágenes sin romper enlaces y llenar con IA su texto alternativo, título y leyenda.
 
+**Guía, capturas y preguntas frecuentes:** [www.designsandit.com/plugin-crea-texto-alternativo-wordpress-media-seo/](https://www.designsandit.com/plugin-crea-texto-alternativo-wordpress-media-seo/?utm_source=github&utm_medium=referral&utm_campaign=media-seo)
+
 Lo hicimos en [Designs and IT](https://www.designsandit.com/?utm_source=github&utm_medium=referral&utm_campaign=media-seo) porque los plugins de renombrado que usábamos dejaban copias del archivo viejo, no actualizaban los enlaces dentro de Elementor ni de otros constructores, y no redirigían la URL anterior. Esto es lo que hace distinto:
 
 - **Mueve el archivo, no lo copia.** Regenera los tamaños y borra las miniaturas viejas.

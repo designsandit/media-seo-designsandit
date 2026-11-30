@@ -278,6 +278,7 @@ class DITMS_Admin {
 				Media SEO <?php echo esc_html( DITMS_VERSION ); ?> es una herramienta de
 				<a href="https://www.designsandit.com/?utm_source=media-seo&amp;utm_medium=plugin&amp;utm_campaign=ajustes" target="_blank" rel="noopener">Designs and IT</a>,
 				agencia SEO en Colombia y Estados Unidos.
+				<a href="<?php echo esc_url( DITMS_PAGE . '?utm_source=media-seo&utm_medium=plugin&utm_campaign=ajustes' ); ?>" target="_blank" rel="noopener">Guía del plugin</a> ·
 				<a href="<?php echo esc_url( DITMS_REPO ); ?>" target="_blank" rel="noopener">Novedades y código</a>
 			</p>
 		</div>

@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name:       Media SEO by Designs and IT
- * Plugin URI:        https://github.com/designsandit/media-seo-designsandit
+ * Plugin URI:        https://www.designsandit.com/plugin-crea-texto-alternativo-wordpress-media-seo/?utm_source=media-seo&utm_medium=plugin&utm_campaign=lista-plugins
  * Description:       Renombra archivos de la biblioteca de medios de forma segura (borra los archivos viejos, regenera tamaños, actualiza enlaces y deja redirección 301) y genera con IA el texto alternativo, el título y la leyenda orientados a SEO.
- * Version:           1.5.1
+ * Version:           1.5.2
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Designs and IT
@@ -16,13 +16,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'DITMS_VERSION', '1.5.1' );
+define( 'DITMS_VERSION', '1.5.2' );
 define( 'DITMS_FILE', __FILE__ );
 define( 'DITMS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'DITMS_URL', plugin_dir_url( __FILE__ ) );
 define( 'DITMS_OPTION', 'ditms_settings' );
 define( 'DITMS_REDIRECTS', 'ditms_redirects' );
 define( 'DITMS_REPO', 'https://github.com/designsandit/media-seo-designsandit' );
+define( 'DITMS_PAGE', 'https://www.designsandit.com/plugin-crea-texto-alternativo-wordpress-media-seo/' );
 define( 'DITMS_USAGE', 'ditms_usage' );
 
 require_once DITMS_DIR . 'includes/helpers.php';
